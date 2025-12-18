@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Serdar UNAL 👋
 
-<!--
-**SerdarUnals/SerdarUnals** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an **Electrical and Electronics Engineering** student at Sakarya University of Applied Sciences, with a prior degree in **Computer Programming** from Istanbul University. I bridge the gap between hardware and software by focusing on embedded systems and intelligent solutions.
 
-Here are some ideas to get you started:
+### 🔭 Current Focus
+- **Embedded Systems Engineering:** Developing high-performance firmware with C/Embedded C.
+- **Hardware Design:** Designing professional-grade PCBs using Altium Designer & Proteus.
+- **Artificial Intelligence:** Integrating AI models into embedded environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Technical Skills
+
+| Category | Tools & Languages |
+| :--- | :--- |
+| **Languages** | C, Embedded C, Python, JavaScript, HTML, CSS |
+| **Hardware/PCB** | Altium Designer, Proteus (Ares & Isis) |
+| **Microcontrollers** | STM32, ESP32, Arduino |
+| **Data & Analysis** | SPSS, Python (Data Science libraries) |
+| **Version Control** | Git, GitHub |
+
+### 📫 How to reach me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/ahmet-serdar-unal/))
+
+---
